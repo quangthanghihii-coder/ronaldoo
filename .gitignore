@@ -1,0 +1,7 @@
+.DS_Store
+.theos/
+theos/.theos/
+theos/output/
+theos/packages/
+build-unsigned/
+*.xcodeproj/

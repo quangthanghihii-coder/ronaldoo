@@ -1,0 +1,9 @@
+Package: com.ronaldogoat.app
+Name: Ronaldo Goat
+Version: 2.1.0
+Architecture: iphoneos-arm
+Description: Ronaldo Goat fan application
+Maintainer: Ronaldo Goat
+Author: Ronaldo Goat
+Section: Applications
+Depends: firmware (>= 16.0)
