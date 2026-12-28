@@ -1,0 +1,18 @@
+name: RonaldoGoat
+options:
+  bundleIdPrefix: com.ronaldogoat
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+targets:
+  RonaldoGoat:
+    type: application
+    platform: iOS
+    deploymentTarget: '16.0'
+    sources: [RonaldoGoat]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ronaldogoat.app
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Ronaldo Goat
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES

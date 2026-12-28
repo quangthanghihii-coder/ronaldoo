@@ -1,0 +1,3 @@
+# Yêu cầu cho Grok Build
+
+Hãy dùng macOS Cloud Agent để build dự án SwiftUI này cho iPhone thật. Cài XcodeGen nếu cần, chạy `./scripts/build-unsigned-ipa.sh`, sửa mọi lỗi build rồi chạy lại. Kiểm tra nội dung IPA có `Payload/RonaldoGoat.app` được build cho iphoneos, không phải iOS Simulator. Cung cấp `build-unsigned/RonaldoGoat-unsigned.ipa` dưới dạng artifact tải xuống. IPA phải chưa ký, không yêu cầu chứng chỉ hoặc đăng nhập Apple vì tôi sẽ tự ký trên iPhone. Đồng thời chạy app trên iOS Simulator, kiểm tra các tab, dữ liệu rỗng và thông báo lỗi; nêu rõ những gì đã kiểm thử thực tế. Không commit API key.
